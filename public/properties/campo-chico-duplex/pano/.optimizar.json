@@ -1,0 +1,182 @@
+{
+  "pano/living-desktop.webp": {
+    "clave": {
+      "source": "22.png",
+      "mtime": 1797256544840.1873,
+      "size": 288157,
+      "ancho": 2560,
+      "calidad": 80
+    }
+  },
+  "pano/living-mobile.webp": {
+    "clave": {
+      "source": "22.png",
+      "mtime": 1797256544840.1873,
+      "size": 288157,
+      "ancho": 1600,
+      "calidad": 80
+    }
+  },
+  "pano/living-placares-desktop.webp": {
+    "clave": {
+      "source": "14.png",
+      "mtime": 1797256544834.2424,
+      "size": 222189,
+      "ancho": 2560,
+      "calidad": 80
+    }
+  },
+  "pano/living-placares-mobile.webp": {
+    "clave": {
+      "source": "14.png",
+      "mtime": 1797256544834.2424,
+      "size": 222189,
+      "ancho": 1600,
+      "calidad": 80
+    }
+  },
+  "pano/cocina-desktop.webp": {
+    "clave": {
+      "source": "10.png",
+      "mtime": 1797256544832.147,
+      "size": 233687,
+      "ancho": 2560,
+      "calidad": 80
+    }
+  },
+  "pano/cocina-mobile.webp": {
+    "clave": {
+      "source": "10.png",
+      "mtime": 1797256544832.147,
+      "size": 233687,
+      "ancho": 1600,
+      "calidad": 80
+    }
+  },
+  "pano/cocina-isla-desktop.webp": {
+    "clave": {
+      "source": "08.png",
+      "mtime": 1797256544830.7349,
+      "size": 290986,
+      "ancho": 2560,
+      "calidad": 80
+    }
+  },
+  "pano/cocina-isla-mobile.webp": {
+    "clave": {
+      "source": "08.png",
+      "mtime": 1797256544830.7349,
+      "size": 290986,
+      "ancho": 1600,
+      "calidad": 80
+    }
+  },
+  "pano/patio-desktop.webp": {
+    "clave": {
+      "source": "15.png",
+      "mtime": 1797256544834.7551,
+      "size": 310987,
+      "ancho": 2560,
+      "calidad": 80
+    }
+  },
+  "pano/patio-mobile.webp": {
+    "clave": {
+      "source": "15.png",
+      "mtime": 1797256544834.7551,
+      "size": 310987,
+      "ancho": 1600,
+      "calidad": 80
+    }
+  },
+  "pano/parrilla-desktop.webp": {
+    "clave": {
+      "source": "17.png",
+      "mtime": 1797256544836.324,
+      "size": 208644,
+      "ancho": 2560,
+      "calidad": 80
+    }
+  },
+  "pano/parrilla-mobile.webp": {
+    "clave": {
+      "source": "17.png",
+      "mtime": 1797256544836.324,
+      "size": 208644,
+      "ancho": 1600,
+      "calidad": 80
+    }
+  },
+  "pano/dormitorio-principal-desktop.webp": {
+    "clave": {
+      "source": "16.png",
+      "mtime": 1797256544835.5952,
+      "size": 267821,
+      "ancho": 2560,
+      "calidad": 80
+    }
+  },
+  "pano/dormitorio-principal-mobile.webp": {
+    "clave": {
+      "source": "16.png",
+      "mtime": 1797256544835.5952,
+      "size": 267821,
+      "ancho": 1600,
+      "calidad": 80
+    }
+  },
+  "pano/dormitorio-2-desktop.webp": {
+    "clave": {
+      "source": "03.png",
+      "mtime": 1797256544827.3555,
+      "size": 197949,
+      "ancho": 2560,
+      "calidad": 80
+    }
+  },
+  "pano/dormitorio-2-mobile.webp": {
+    "clave": {
+      "source": "03.png",
+      "mtime": 1797256544827.3555,
+      "size": 197949,
+      "ancho": 1600,
+      "calidad": 80
+    }
+  },
+  "pano/dormitorio-3-desktop.webp": {
+    "clave": {
+      "source": "13.png",
+      "mtime": 1797256544833.6992,
+      "size": 228117,
+      "ancho": 2560,
+      "calidad": 80
+    }
+  },
+  "pano/dormitorio-3-mobile.webp": {
+    "clave": {
+      "source": "13.png",
+      "mtime": 1797256544833.6992,
+      "size": 228117,
+      "ancho": 1600,
+      "calidad": 80
+    }
+  },
+  "pano/barrio-desktop.webp": {
+    "clave": {
+      "source": "19.jpg",
+      "mtime": 1797256544838.0867,
+      "size": 613771,
+      "ancho": 2560,
+      "calidad": 80
+    }
+  },
+  "pano/barrio-mobile.webp": {
+    "clave": {
+      "source": "19.jpg",
+      "mtime": 1797256544838.0867,
+      "size": 613771,
+      "ancho": 1600,
+      "calidad": 80
+    }
+  }
+}

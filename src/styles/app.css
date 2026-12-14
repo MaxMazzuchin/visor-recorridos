@@ -1,0 +1,246 @@
+:root {
+  --color-primary: #5a0028;
+  --color-on-primary: #ffffff;
+  --color-surface: #1f1d1d;
+  --color-on-surface: #f4f2ef;
+  --alto-barra: 0px;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  background: #000;
+  color: var(--color-on-surface);
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+body { height: 100dvh; }
+
+#viewer { position: fixed; inset: 0; }
+
+.cabecera {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: calc(10px + env(safe-area-inset-top)) calc(12px + env(safe-area-inset-right)) 10px calc(12px + env(safe-area-inset-left));
+  background: linear-gradient(color-mix(in srgb, var(--color-surface) 88%, transparent), transparent);
+}
+.cabecera .logo {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+  border-radius: 6px;
+  background: #c8c8c6;
+  padding: 2px;
+  flex: none;
+}
+.cabecera .textos { min-width: 0; flex: 1; }
+.cabecera h1 {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 700;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.cabecera p {
+  margin: 0;
+  font-size: 0.8rem;
+  opacity: 0.85;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.cabecera .precio { font-weight: 700; color: var(--color-on-surface); }
+
+.boton {
+  min-height: 44px;
+  min-width: 44px;
+  padding: 0 14px;
+  border: 0;
+  border-radius: 10px;
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  flex: none;
+}
+.boton.secundario {
+  background: rgba(255, 255, 255, 0.14);
+  color: var(--color-on-surface);
+}
+.boton[aria-pressed="true"] { background: var(--color-primary); color: var(--color-on-primary); }
+
+.ambientes {
+  position: fixed;
+  top: 80px;
+  left: 16px;
+  bottom: 16px;
+  width: 240px;
+  z-index: 9;
+  padding: 10px;
+  overflow: auto;
+  border-radius: 14px;
+  background: color-mix(in srgb, var(--color-surface) 88%, transparent);
+  transition: transform 0.25s ease;
+}
+.ambientes.oculto { transform: translateX(-270px); }
+.ambientes ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.ambientes button {
+  width: 100%;
+  min-height: 44px;
+  padding: 8px 12px;
+  border: 0;
+  border-radius: 10px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.ambientes button[aria-current="true"] { background: var(--color-primary); color: var(--color-on-primary); }
+
+/* Hotspots con estilo de marca */
+.hs { display: flex; align-items: center; gap: 6px; cursor: pointer; white-space: nowrap; }
+.hs-punto {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--color-primary);
+  border: 3px solid #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.45);
+  flex: none;
+}
+.hs-etiqueta {
+  padding: 5px 10px;
+  border-radius: 999px;
+  background: var(--color-surface);
+  color: var(--color-on-surface);
+  font-size: 13px;
+  font-weight: 600;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
+}
+.hs-sel .hs-punto { outline: 3px solid #ffd54a; outline-offset: 2px; }
+body.transicion .hs { pointer-events: none; }
+
+/* Editor */
+.editor {
+  position: fixed;
+  top: 80px;
+  right: 16px;
+  z-index: 11;
+  width: 300px;
+  max-height: calc(100dvh - 100px);
+  overflow: auto;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  border-radius: 14px;
+  background: var(--color-surface);
+  color: var(--color-on-surface);
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.5);
+  font-size: 13px;
+}
+.editor[hidden] { display: none; }
+.editor h3 { margin: 4px 0 0; font-size: 14px; }
+.editor label { display: flex; flex-direction: column; gap: 4px; }
+.editor select, .editor input {
+  min-height: 40px;
+  padding: 6px 10px;
+  border: 0;
+  border-radius: 8px;
+  font: inherit;
+}
+.editor button {
+  min-height: 40px;
+  padding: 0 12px;
+  border: 0;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.14);
+  color: var(--color-on-surface);
+  font: inherit;
+  cursor: pointer;
+}
+.ed-fila { display: flex; gap: 8px; flex-wrap: wrap; }
+.ed-coord, .ed-ayuda, .ed-msg { margin: 0; opacity: 0.85; }
+.ed-msg { min-height: 1em; }
+
+/* Editor: plegable y avisos */
+.editor .ed-toggle {
+  width: 100%;
+  min-height: 0;
+  padding: 0;
+  border-radius: 0;
+  background: none;
+  color: inherit;
+  text-align: left;
+}
+.ed-contenido { display: flex; flex-direction: column; gap: 10px; }
+.editor.plegado { gap: 0; }
+.editor.plegado .ed-contenido { display: none; }
+.ed-aviso {
+  margin: 0;
+  padding: 8px 10px;
+  border-left: 3px solid #ffd54a;
+  border-radius: 8px;
+  background: rgba(255, 213, 74, 0.12);
+}
+.ed-aviso p { margin: 0 0 6px; }
+.ed-aviso ul { margin: 4px 0 0; padding-left: 18px; }
+.ed-borrador { margin: 0; font-weight: 600; }
+
+/* Mensajes */
+.estado {
+  position: fixed;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 20;
+  max-width: 88vw;
+  padding: 18px;
+  border-radius: 14px;
+  background: var(--color-surface);
+  color: var(--color-on-surface);
+  white-space: pre-line;
+}
+.estado[hidden] { display: none; }
+.estado.fatal { border: 2px solid var(--color-primary); }
+
+/* Mobile: barra de ambientes abajo, con scroll horizontal */
+@media (max-width: 900px) {
+  /* En mobile la lista de ambientes es una barra fija abajo: el botón sobra. */
+  #btn-ambientes {
+    display: none;
+  }
+  .ambientes {
+    top: auto;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: auto;
+    border-radius: 14px 14px 0 0;
+    padding: 8px calc(8px + env(safe-area-inset-right)) calc(8px + env(safe-area-inset-bottom)) calc(8px + env(safe-area-inset-left));
+  }
+  .ambientes.oculto { transform: translateY(100%); }
+  .ambientes ul { flex-direction: row; overflow-x: auto; }
+  .ambientes button { width: auto; white-space: nowrap; }
+  .editor {
+    top: auto;
+    left: 0;
+    right: 0;
+    bottom: var(--alto-barra, 0px);
+    width: auto;
+    max-height: 45dvh;
+    border-radius: 14px 14px 0 0;
+  }
+  .cabecera .textos p { font-size: 0.72rem; }
+}

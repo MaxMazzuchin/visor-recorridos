@@ -1,0 +1,299 @@
+{
+  "id": "campo-chico-duplex",
+  "title": "Dúplex en Campo Chico",
+  "subtitle": "Bernardo O’Higgins al 7500 · Córdoba Capital",
+  "price": "USD 275.000",
+  "branding": {
+    "name": "De la Rúa Inmuebles",
+    "logo": "logo.png",
+    "colors": {
+      "primary": "#5a0028",
+      "onPrimary": "#ffffff",
+      "surface": "#1f1d1d",
+      "onSurface": "#f4f2ef"
+    }
+  },
+  "startRoom": "living",
+  "rooms": [
+    {
+      "id": "living",
+      "name": "Living comedor",
+      "type": "flat",
+      "hfov": 90,
+      "source": "22.png",
+      "panorama": "pano/living",
+      "initialView": {
+        "yaw": 0,
+        "pitch": 0
+      },
+      "hotspots": [
+        {
+          "id": "h1",
+          "target": "living-placares",
+          "label": "Placares",
+          "yaw": 31.5,
+          "pitch": -5.9
+        },
+        {
+          "id": "h2",
+          "target": "patio",
+          "label": "Patio",
+          "yaw": 0,
+          "pitch": 4.7
+        },
+        {
+          "id": "h3",
+          "target": "dormitorio-principal",
+          "label": "Escalera a planta alta",
+          "yaw": -34.2,
+          "pitch": 0
+        }
+      ]
+    },
+    {
+      "id": "living-placares",
+      "name": "Living con placares",
+      "type": "flat",
+      "hfov": 90,
+      "source": "14.png",
+      "panorama": "pano/living-placares",
+      "initialView": {
+        "yaw": 0,
+        "pitch": 0
+      },
+      "hotspots": [
+        {
+          "id": "h1",
+          "target": "living",
+          "label": "Living comedor",
+          "yaw": -34.2,
+          "pitch": -2.9
+        },
+        {
+          "id": "h2",
+          "target": "cocina",
+          "label": "Cocina",
+          "yaw": 4.5,
+          "pitch": -5.9
+        }
+      ]
+    },
+    {
+      "id": "cocina",
+      "name": "Cocina",
+      "type": "flat",
+      "hfov": 90,
+      "source": "10.png",
+      "panorama": "pano/cocina",
+      "initialView": {
+        "yaw": 0,
+        "pitch": 0
+      },
+      "hotspots": [
+        {
+          "id": "h1",
+          "target": "living-placares",
+          "label": "Living",
+          "yaw": 27,
+          "pitch": -4
+        },
+        {
+          "id": "h2",
+          "target": "cocina-isla",
+          "label": "Isla",
+          "yaw": -19.8,
+          "pitch": -2.9
+        }
+      ]
+    },
+    {
+      "id": "cocina-isla",
+      "name": "Cocina con isla",
+      "type": "flat",
+      "hfov": 90,
+      "source": "08.png",
+      "panorama": "pano/cocina-isla",
+      "initialView": {
+        "yaw": 0,
+        "pitch": 0
+      },
+      "hotspots": [
+        {
+          "id": "h1",
+          "target": "cocina",
+          "label": "Cocina",
+          "yaw": -31.5,
+          "pitch": -5.9
+        },
+        {
+          "id": "h2",
+          "target": "patio",
+          "label": "Patio",
+          "yaw": 10.8,
+          "pitch": 4.7
+        }
+      ]
+    },
+    {
+      "id": "patio",
+      "name": "Patio",
+      "type": "flat",
+      "hfov": 90,
+      "source": "15.png",
+      "panorama": "pano/patio",
+      "initialView": {
+        "yaw": 0,
+        "pitch": 0
+      },
+      "hotspots": [
+        {
+          "id": "h1",
+          "target": "living",
+          "label": "Living comedor",
+          "yaw": 13.5,
+          "pitch": -5
+        },
+        {
+          "id": "h2",
+          "target": "cocina-isla",
+          "label": "Cocina",
+          "yaw": -27,
+          "pitch": 0
+        },
+        {
+          "id": "h3",
+          "target": "parrilla",
+          "label": "Parrilla",
+          "yaw": -3.6,
+          "pitch": -3
+        }
+      ]
+    },
+    {
+      "id": "parrilla",
+      "name": "Parrilla",
+      "type": "flat",
+      "hfov": 90,
+      "source": "17.png",
+      "panorama": "pano/parrilla",
+      "initialView": {
+        "yaw": 0,
+        "pitch": 0
+      },
+      "hotspots": [
+        {
+          "id": "h1",
+          "target": "patio",
+          "label": "Patio",
+          "yaw": 31.5,
+          "pitch": 0
+        }
+      ]
+    },
+    {
+      "id": "dormitorio-principal",
+      "name": "Dormitorio principal",
+      "type": "flat",
+      "hfov": 90,
+      "source": "16.png",
+      "panorama": "pano/dormitorio-principal",
+      "initialView": {
+        "yaw": 0,
+        "pitch": 0
+      },
+      "hotspots": [
+        {
+          "id": "h1",
+          "target": "living",
+          "label": "Escalera a planta baja",
+          "yaw": 23,
+          "pitch": -13
+        },
+        {
+          "id": "h2",
+          "target": "dormitorio-2",
+          "label": "Dormitorio 2",
+          "yaw": 23,
+          "pitch": 9
+        },
+        {
+          "id": "h3",
+          "target": "dormitorio-3",
+          "label": "Dormitorio 3",
+          "yaw": 23,
+          "pitch": -2
+        }
+      ]
+    },
+    {
+      "id": "dormitorio-2",
+      "name": "Dormitorio 2",
+      "type": "flat",
+      "hfov": 90,
+      "source": "03.png",
+      "panorama": "pano/dormitorio-2",
+      "initialView": {
+        "yaw": 0,
+        "pitch": 0
+      },
+      "hotspots": [
+        {
+          "id": "h1",
+          "target": "dormitorio-principal",
+          "label": "Dormitorio principal",
+          "yaw": -36,
+          "pitch": -2.9
+        },
+        {
+          "id": "h2",
+          "target": "barrio",
+          "label": "Vista al barrio",
+          "yaw": 19.8,
+          "pitch": 2.9
+        }
+      ]
+    },
+    {
+      "id": "dormitorio-3",
+      "name": "Dormitorio 3",
+      "type": "flat",
+      "hfov": 90,
+      "source": "13.png",
+      "panorama": "pano/dormitorio-3",
+      "initialView": {
+        "yaw": 0,
+        "pitch": 0
+      },
+      "hotspots": [
+        {
+          "id": "h1",
+          "target": "dormitorio-principal",
+          "label": "Dormitorio principal",
+          "yaw": -7.2,
+          "pitch": -2.9
+        }
+      ]
+    },
+    {
+      "id": "barrio",
+      "name": "Barrio",
+      "type": "flat",
+      "hfov": 90,
+      "source": "19.jpg",
+      "panorama": "pano/barrio",
+      "initialView": {
+        "yaw": 0,
+        "pitch": 0
+      },
+      "hotspots": [
+        {
+          "id": "h1",
+          "target": "dormitorio-2",
+          "label": "Dormitorio 2",
+          "yaw": 0,
+          "pitch": -22.4
+        }
+      ]
+    }
+  ]
+}
